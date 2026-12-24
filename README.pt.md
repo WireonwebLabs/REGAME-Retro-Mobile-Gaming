@@ -8,26 +8,23 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/REGAME-Retro-Mobile-Gaming?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/REGAME-Retro-Mobile-Gaming/total?style=flat-square" alt="Downloads" /></p>
 
-**REGAME** — Play games instantly. Earn XP, view leaderboards, customize profile.
+**REGAME** — Jogue instantaneamente. Ganhe XP, veja tabelas de classificação, personalize perfil.
 
-[**⬇ Download REGAME APK**](https://github.com/WireonwebLabs/REGAME-Retro-Mobile-Gaming/releases/download/v15/REGAME-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/REGAME-Retro-Mobile-Gaming/releases) · [Site](https://wireonweblabs.netlify.app/app/regame)
+[**⬇ Baixar REGAME APK**](https://github.com/WireonwebLabs/REGAME-Retro-Mobile-Gaming/releases/download/v15/REGAME-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/REGAME-Retro-Mobile-Gaming/releases) · [Site](https://wireonweblabs.netlify.app/app/regame)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="REGAME banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="REGAME screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="REGAME screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="REGAME screenshot 3" />
+  <img src="assets/screenshot-1.webp" width="230" alt="REGAME screenshot 1" />
+  <img src="assets/screenshot-2.webp" width="230" alt="REGAME screenshot 2" />
+  <img src="assets/screenshot-3.webp" width="230" alt="REGAME screenshot 3" />
   <img src="assets/screenshot-4.png" width="230" alt="REGAME screenshot 4" />
 </p>
 
 ## Recursos
 
-- REGAME lets you play a variety of games directly in the app, including classic titles and selected mobile games.
-- **Play Games Instantly**  Access arcade-style classics and other games without separate downloads.
-- **Progression System**  Earn XP by playing games.
-- Your profile levels up through continued play.
-- ****Leaderboards**  View rankings across:** - All-time  - Monthly  - Weekly  Top positions appear highlighted in Gold, Silver, or Bronze.
-- Earn XP, view leaderboards, customize profile.
+- **Tabelas de classificação Veja as classificações em:** - Sempre - Mensalmente - Semanalmente As melhores posições aparecem destacadas em Ouro, Prata ou Bronze.
+- REGAME permite que você jogue uma variedade de jogos diretamente no aplicativo, incluindo títulos clássicos e jogos móveis selecionados.
+- Jogue instantaneamente Acesse clássicos do estilo arcade e outros jogos sem downloads separados.
 
 ## Como instalar
 
@@ -40,4 +37,4 @@
 
 Criado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Suporte: wireonweblabs@gmail.com
 
-<sub>Palavras-chave: regame, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Palavras-chave: jogar novamente, retrô e arcade, jogos android, jogos retrô, arcada, jogos para celular, baixar apk</sub>
